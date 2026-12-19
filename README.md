@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # TaskFlow - Personal To-Do App
 
@@ -136,3 +137,7 @@ From the client folder:
     npm run build
 
 The production build is created in the client/dist folder.
+=======
+# personal-todo-app
+A full-stack Personal To-Do App built with React.js, Node.js, Express.js, and MongoDB. Features include secure user authentication, task management, priority levels, due dates, search, filters, and a personalized dashboard.
+>>>>>>> da3bbdaf036c4f3743bfbda5a5829d908c679c4c
